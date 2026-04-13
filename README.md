@@ -1,7 +1,8 @@
 # 💊 Smart Medicine Reminder and Pillbox System Using Web App and Load Cells
 
 ## 🎥 Demo Video
-[Watch Demo](https://youtube.com/shorts/D-QWhhWcBqQ?si=bPPSP0Rd84emOTqe)
+
+[![Watch Demo](https://img.youtube.com/vi/D-QWhhWcBqQ/0.jpg)](https://youtube.com/shorts/D-QWhhWcBqQ)
 
 ---
 
