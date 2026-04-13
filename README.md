@@ -1,4 +1,4 @@
-# 💊 Smart Medicine Reminder and Pillbox System Using Web App and Load Cells
+# 💊 Smart Medicine Reminder and Pillbox System Using ESP32, Web App and Load Cells
 
 ## 🎥 Demo Video
 
